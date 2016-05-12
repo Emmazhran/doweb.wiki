@@ -22,10 +22,10 @@ Web应用名字是“足印”，是用户用来记录自己在城市的旅游�
 3. 用户可以在标记处简短地记录旅行信息，如时间、天气、心情等，还可以上传旅行中拍摄的照片。
 4. 用户可以缩放地图，以便在比较具体的地方做标记。
 5. 用户可以查看地图上任意地点网友们留下的旅行记录。
-六、项目描述(the project description)
+# 六、项目描述(the project description)
 开发语言：java
 平台和框架：Appache+tomcat+mysql;ssh(struts+spring+Hibernate);
-七、预算(the budget)
+# 七、预算(the budget)
 本项目9人参与，其中5人主要负责技术参与，比如网站构建与维护。4人主要负责调研、网站规划与部分的构建。
 费用用途：
 1、网站开发与维护 
@@ -44,5 +44,5 @@ Web工程小组:
 13130140394	张欣
 13130140395	陈泽兰
 
-九、更好的建议(letter proposal)
-十、总结（Conclusion）
+# 九、更好的建议(letter proposal)
+# 十、总结（Conclusion）
