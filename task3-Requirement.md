@@ -14,7 +14,7 @@
 
 # 七、管理及内容录入任务分配
 管理：
-Emmazhran
+[Emmazhran](https://github.com/Emmazhran)https://github.com/Emmazhran
 yinyu-0620
 内容录入：
 
