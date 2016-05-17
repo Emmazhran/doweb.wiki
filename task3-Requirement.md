@@ -14,6 +14,7 @@
 
 # 七、管理及内容录入任务分配
 管理：
+
 [Emmazhran](https://github.com/Emmazhran)
 
 [yinyu-0620](https://github.com/yinyu-0620)
@@ -29,8 +30,11 @@
 [dengyijiao0385](https://github.com/dengyijiao0385)
 
 [LinJJ1007](https://github.com/LinJJ1007)
+
 [7chenzelan](https://github.com/7chenzelan)
+
 [tangyw386](https://github.com/tangyw386)
+
 # 八、项目进度表
        时间                         	阶段
 2016/05/17 —— 2016/05/24	项目需求分析和设计
