@@ -9,3 +9,7 @@ https://github.com/Emmazhran/doweb/wiki/task2-project-plan
 Task#3
 
 https://github.com/Emmazhran/doweb/wiki/task3-Requirement
+
+Task#4
+
+https://github.com/Emmazhran/doweb/wiki/task4-Modeling
