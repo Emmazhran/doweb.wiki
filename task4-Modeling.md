@@ -19,5 +19,5 @@
 #### 序列图     
 下面主要展示动态交互建模     
 序列图如下：     
-git add 捕获.jpg git commit -t "序列图" git push origin master
+
 
