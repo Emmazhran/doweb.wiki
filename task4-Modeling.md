@@ -26,3 +26,4 @@
 #### 序列图     
 下面主要展示动态交互建模     
 序列图如下：     
+![序列图](https://github.com/Emmazhran/doweb/blob/master/%E5%BA%8F%E5%88%97%E5%9B%BE.png)
