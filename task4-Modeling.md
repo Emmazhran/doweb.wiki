@@ -8,7 +8,8 @@
 ![用例图](https://github.com/Emmazhran/doweb/blob/master/usecaseofs.png)
 
 ####相关用例描述：
-##1、用例一
+1、用例一     
+
 ##用例名称：	注册（Register）
 ##主要参与角色：	游客（Guest）
 ##简要说明：	游客需进行注册才能成为用户
