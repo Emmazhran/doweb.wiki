@@ -7,7 +7,7 @@
 #### 用例图
 
 #### 活动图
-
+![活动图](https://github.com/Emmazhran/doweb/blob/master/%E6%B4%BB%E5%8A%A8%E5%9B%BE.PNG)
 ### 二、内容建模
 
 #### 类图
