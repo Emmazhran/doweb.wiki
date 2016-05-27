@@ -5,7 +5,7 @@
 ### 一、功能需求建模
 
 #### 用例图
-![用例图](https://github.com/zhouworldcup/hello-world/blob/master/usecaseozj.png)
+![用例图](https://github.com/Emmazhran/doweb/blob/master/usecaseofs.png)
 
 #### 活动图
 ![活动图](https://github.com/Emmazhran/doweb/blob/master/%E6%B4%BB%E5%8A%A8%E5%9B%BE.PNG)
