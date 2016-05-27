@@ -14,6 +14,7 @@
 ![类图](https://github.com/Emmazhran/doweb/blob/master/%E7%B1%BB%E5%9B%BE.png)
 
 #### 状态图
+![状态图](https://github.com/Emmazhran/doweb/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE.png)
 
 ### 三、超文本建模
 
