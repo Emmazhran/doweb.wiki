@@ -6,7 +6,7 @@
 ![应用架构](https://github.com/Emmazhran/doweb/blob/master/应用架构.png)   
 整个web应用的应用架构就如图所示，服务层和数据层之间是Service，而底层就是DB，中间也有一些中间件和catch，service。
 ##详细设计       
-[详细设计](doweb/详细设计文档.wps)
+[详细设计](https://github.com/Emmazhran/doweb/blob/master/详细设计文档.wps)
 
 ##简单交互流程图     
 ![流程图](https://github.com/Emmazhran/doweb/blob/master/liuchengtu.png)        
