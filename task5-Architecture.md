@@ -3,8 +3,8 @@
 ##项目简介
 “足印”作为一个标记旅行地点的web应用，主要支持页面标记和笔记管理等功能。本款web应用主要采用ssh框架，即经典的MVC模式，来实现具体的界面，业务处理逻辑以及各模块间的交互。   
 ##应用架构     
-![应用架构](https://github.com/Emmazhran/doweb/blob/master/%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.PNG)   
-整个web应用的应用架构就如图所示，服务层和数据层之间是Service，而底层就是DB，中间也有一些中间件和catch，service。
+![应用架构](https://github.com/Emmazhran/doweb/blob/master/yingyongjiagou.PNG)   
+整个web应用的应用架构就如图所示，总的是由表示层，业务层，业务数据访问层和数据访问层组成。
 ##详细设计       
 [详细设计](https://github.com/Emmazhran/doweb/blob/master/详细设计文档.wps)
 
