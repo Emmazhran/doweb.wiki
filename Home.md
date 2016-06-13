@@ -17,3 +17,7 @@ https://github.com/Emmazhran/doweb/wiki/task4-Modeling
 Task#5     
  
 https://github.com/Emmazhran/doweb/wiki/task5-Architecture
+
+Task#6
+
+https://github.com/Emmazhran/doweb/wiki/task6-Application-Design
