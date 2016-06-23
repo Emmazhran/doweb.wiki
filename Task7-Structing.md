@@ -26,7 +26,7 @@
 选择适当粒度，根据部署原则：管理客户对web应用增量的期望、安装与测试交付包、交付前建立支持制度、先改正有缺陷的web应用，然后再支付。
 根据超文本标记语言HTML、脚本语言Javascript、XML技术的部署环境中，使用MVC的设计模式和CMS实现Web应用部署
 Web应用技术开发组成：
-![1](https://github.com/Emmazhran/doweb/blob/master/7-1.png)
+![1](https://github.com/Emmazhran/doweb/blob/master/7-2.png)
 
 我们团队通过“构建成功web应用的十项黄金法则”来构建Web应用：
 1.web应用速度必须要快：速度优于功能，速度是最重要的。
